@@ -2,6 +2,16 @@
 
 A mobile-first agricultural operating system and record-keeping companion prototype designed for smallholder farmers in Maharashtra.
 
+## Screenshots
+
+| Home | My Farm: today's tasks | Crop Check |
+|:---:|:---:|:---:|
+| <img src="docs/screenshots/home.jpg" width="240" alt="Home screen with Crop Check, Schemes, Mandi Mitra, Business and My Farm"> | <img src="docs/screenshots/my-farm.jpg" width="240" alt="My Farm screen listing tasks for each field"> | <img src="docs/screenshots/crop-check.jpg" width="240" alt="Crop Check screen for field and leaf photo checks"> |
+| **Mandi Mitra: where to sell** | **Government schemes** | **My Farm in Marathi** |
+| <img src="docs/screenshots/mandi-mitra.jpg" width="240" alt="Mandi Mitra screen asking for crop, quantity and quality"> | <img src="docs/screenshots/schemes.jpg" width="240" alt="Schemes screen with eligibility filters"> | <img src="docs/screenshots/my-farm-marathi.jpg" width="240" alt="My Farm screen in Marathi"> |
+
+*Screens show the built-in sample account and sample data.*
+
 ## Product Promise
 
 > "When a farmer notices crop stress, Shet Samruddhi helps them record what happened, see what area-level information is available, and share a clear case with a Mitra or the right official channel."
